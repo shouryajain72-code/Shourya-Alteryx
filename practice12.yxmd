@@ -1,0 +1,253 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2024.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="6" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>sales_data.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Store" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="DayOfWeek" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="Date" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="Sales" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="Customers" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="Open" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="Promo" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="StateHoliday" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="SchoolHoliday" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AutoField.AutoField">
+        <Position x="126" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields>
+            <Field field="Store" selected="True" />
+            <Field field="DayOfWeek" selected="True" />
+            <Field field="Date" selected="True" />
+            <Field field="Sales" selected="True" />
+            <Field field="Customers" selected="True" />
+            <Field field="Open" selected="True" />
+            <Field field="Promo" selected="False" />
+            <Field field="StateHoliday" selected="False" />
+            <Field field="SchoolHoliday" selected="False" />
+            <Field field="*Unknown" selected="True" />
+          </Fields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Store" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Int16" />
+            <Field name="DayOfWeek" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Byte" />
+            <Field name="Date" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Date" />
+            <Field name="Sales" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Int16" />
+            <Field name="Customers" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Int16" />
+            <Field name="Open" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="Byte" />
+            <Field name="Promo" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="StateHoliday" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+            <Field name="SchoolHoliday" size="254" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\sales_data.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAutoField" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings>
+        <Position x="318" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Select Fields">Store=False,DayOfWeek=False,Date=False,Sales=True,Customers=False,Open=False,Promo=True,StateHoliday=False,SchoolHoliday=False,Week Day=False</Value>
+          <Value name="Sample Data">False</Value>
+          <Value name="Number">True</Value>
+          <Value name="NNumber">5000</Value>
+          <Value name="Percent">False</Value>
+          <Value name="NPercent">10</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings Macro="Predictive Tools\Field_Summary_Report.yxmc" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="414" y="-6" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_5244_5ea05c628b77441bad6b01d7adaa706d_\Engine_5244_c87dcb6d8f8743719c3e81fe9f087117~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="222" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Switch([DayOfWeek],0,1,&quot;Monday&quot;,2,&quot;Tuesday&quot;,3,&quot;Wednesday&quot;,4,&quot;Thursday&quot;,5,&quot;Friday&quot;,6,&quot;Saturday&quot;,7,&quot;Sunday&quot;)" field="Week Day" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Week Day = Switch([DayOfWeek],0,1,"Monday",2,"Tuesday",3,"Wednesday",4,"Thursday...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.PearsonCorrelation.PearsonCorrelation">
+        <Position x="318" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields orderChanged="False">
+            <Field name="Store" />
+            <Field name="DayOfWeek" />
+            <Field name="Sales" />
+            <Field name="Customers" />
+            <Field name="Open" />
+            <Field name="*Unknown" selected="False" />
+          </Fields>
+          <Covariance value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxPearsonCorrelation" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Reports" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="3" Connection="Field Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>practice12</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="2dac5e96-4c64-409e-a3c2-f2f421b2b9cd" />
+      <Telemetry>
+        <PreviousWorkflowId value="06783fd0-e19c-4777-95da-2953924725c7" />
+        <OriginWorkflowId value="06783fd0-e19c-4777-95da-2953924725c7" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

@@ -1,0 +1,1148 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2024.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>StoreSales11.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Record_ID" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Store" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Department" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Weekly_Sales" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="IsHoliday" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Bool" />
+            <Field name="Date" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Date" />
+            <Field name="Year" size="255" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Month" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="MonthName" size="255" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="City" size="255" source="File: C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\StoreSales11.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerTable.PortfolioComposerTable">
+        <Position x="342" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TableMode>Basic</TableMode>
+          <GroupingFields orderChanged="False" />
+          <Width>100%</Width>
+          <ShowBarGraph value="True" />
+          <BarGraphField>Weekly_Sales</BarGraphField>
+          <TableFields orderChanged="False">
+            <Field name="Record_ID" selected="True" Alignment="Right" />
+            <Field name="Store" selected="True" Alignment="Right" />
+            <Field name="Department" selected="True" Alignment="Right" />
+            <Field name="Weekly_Sales" selected="True" Alignment="Right" Width="" Places="0" />
+            <Field name="IsHoliday" selected="True" Alignment="Left" />
+            <Field name="Date" selected="True" Alignment="Left" />
+            <Field name="Year" selected="True" Alignment="Left" />
+            <Field name="Month" selected="True" Alignment="Right" />
+            <Field name="MonthName" selected="True" Alignment="Left" />
+            <Field name="City" selected="True" Alignment="Left" />
+            <Field name="*Unknown" selected="True" Alignment="Right" />
+          </TableFields>
+          <TableStyles>
+            <Style Name="Data" Font="Arial" Size="8" TextColor="#000000" BackColor="#ffffff" AltColor="#f0f0f0" RowGroup="1" />
+            <Style Name="Header" Font="Arial" Size="10" TextColor="#000000" BackColor="#dbdbdb" />
+            <Style Name="Borders" Width="1" DataColor="#000000" HeaderColor="#000000" RowBorder="None" BasicColBorder="Default (Use Per Column Setting)" />
+            <Style Name="Table" CellPadding="0" ColumnPadding="0" TableBorder="true" Width="1" BorderColor="#000000" />
+            <Style Name="BarGraph" Width="100" Height="15" AutoScale="true" Min="0" Max="100" BaseValue="0" LabelBars="true" ColorMode="Single" TextColor="#b0c4de" BarPalette="#b30023,#00488c,#1e6c0b,#d84000,#f0b400,#332600,#5400a8,#434c43" BarFormula="&quot;Green&quot;" OutlineBars="true" OutlineColor="#000000" />
+          </TableStyles>
+          <StyleRules>
+            <Rule Name="b4ba0f7c-f262-4a1f-99ff-d1a9ffcd2179">
+              <RowRule value="False" />
+              <HighPrecedence value="False" />
+              <Field>Weekly_Sales</Field>
+              <Test>Simple</Test>
+              <ApplyTo>Data</ApplyTo>
+              <SimpleVar>Weekly_Sales</SimpleVar>
+              <SimpleOp>&gt;=</SimpleOp>
+              <SimpleConst>18000</SimpleConst>
+              <Formula>1</Formula>
+              <Style BackColor="#460046" />
+              <PrettyName>Weekly_Sales Rule 1</PrettyName>
+            </Rule>
+            <Rule Name="d65ecdac-0bcc-4a2b-a101-0de420fb4dea">
+              <RowRule value="True" />
+              <HighPrecedence value="False" />
+              <Field />
+              <Test>Simple</Test>
+              <ApplyTo>Data</ApplyTo>
+              <SimpleVar>Weekly_Sales</SimpleVar>
+              <SimpleOp>&gt;=</SimpleOp>
+              <SimpleConst>18000</SimpleConst>
+              <Formula>1</Formula>
+              <Style TextColor="#29307e" BackColor="#2f1118" />
+              <PrettyName>Row Rule 1</PrettyName>
+            </Rule>
+          </StyleRules>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Basic Table</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerTablePlugin" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="438" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_8512_89d542c2db05409781d54fb4593e5bed_\Engine_8512_7e314b437e9c43a28bb1403d35570be0~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="150" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="Date" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Date - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="246" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>First</Mode>
+          <N>40</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>First 40 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="PlotlyCharting">
+        <Position x="150" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ChartingFields>
+            <Traces json:Array="true" xmlns:json="http://james.newtonking.com/projects/json">
+              <type>scatter</type>
+              <mode>lines</mode>
+              <name>Weekly by cities</name>
+              <xsrc>City</xsrc>
+              <x />
+              <ysrc>Weekly_Sales</ysrc>
+              <y />
+              <valuessrc>Weekly_Sales</valuessrc>
+              <values />
+              <labelssrc>City</labelssrc>
+              <labels />
+            </Traces>
+            <Layout>
+              <title>
+                <text>Weekly Share by Cities&amp;nbsp;</text>
+              </title>
+              <font>
+                <family>monospace</family>
+                <size>17</size>
+              </font>
+              <autosize>false</autosize>
+              <width>700</width>
+              <height>849</height>
+              <showlegend>true</showlegend>
+              <hovermode>closest</hovermode>
+              <xaxis>
+                <range>-184.01141776754361</range>
+                <range>278.14811895532671</range>
+                <autorange>false</autorange>
+                <title>
+                  <text>City</text>
+                </title>
+              </xaxis>
+              <yaxis>
+                <range>-188.51335731236549</range>
+                <range>141.60059748968456</range>
+                <autorange>false</autorange>
+                <title>
+                  <text>Weekly_Sales</text>
+                </title>
+              </yaxis>
+              <piecolorway>#2E91E5</piecolorway>
+              <piecolorway>#E15F99</piecolorway>
+              <piecolorway>#1CA71C</piecolorway>
+              <piecolorway>#FB0D0D</piecolorway>
+              <piecolorway>#DA16FF</piecolorway>
+              <piecolorway>#222A2A</piecolorway>
+              <piecolorway>#B68100</piecolorway>
+              <piecolorway>#750D86</piecolorway>
+              <piecolorway>#EB663B</piecolorway>
+              <piecolorway>#511CFB</piecolorway>
+              <piecolorway>#00A08B</piecolorway>
+              <piecolorway>#FB00D1</piecolorway>
+              <piecolorway>#FC0080</piecolorway>
+              <piecolorway>#B2828D</piecolorway>
+              <piecolorway>#6C7C32</piecolorway>
+              <piecolorway>#778AAE</piecolorway>
+              <piecolorway>#862A16</piecolorway>
+              <piecolorway>#A777F1</piecolorway>
+              <piecolorway>#620042</piecolorway>
+              <piecolorway>#1616A7</piecolorway>
+              <piecolorway>#DA60CA</piecolorway>
+              <piecolorway>#6C4516</piecolorway>
+              <piecolorway>#0D2A63</piecolorway>
+              <piecolorway>#AF0038</piecolorway>
+              <margin>
+                <pad>0</pad>
+                <t>100</t>
+                <b>80</b>
+                <l>80</l>
+                <r>80</r>
+              </margin>
+            </Layout>
+          </ChartingFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Pie Charts</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="ComposerInteractiveCharting" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="270" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_8512_89d542c2db05409781d54fb4593e5bed_\Engine_8512_23f3f9078f3a4c968911829e9c63f7fe~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="PlotlyCharting">
+        <Position x="138" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ChartingFields>
+            <Traces json:Array="true" xmlns:json="http://james.newtonking.com/projects/json">
+              <type>bar</type>
+              <mode>markers</mode>
+              <orientation>v</orientation>
+              <xsrc>City</xsrc>
+              <ysrc>Weekly_Sales</ysrc>
+              <transforms json:Array="true">
+                <type>groupby</type>
+                <groupssrc>Year</groupssrc>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2011</groups>
+                <groups>2011</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2012</groups>
+                <groups>2010</groups>
+              </transforms>
+            </Traces>
+            <Layout>
+              <title>
+                <text>Weekly sales by year and city&amp;nbsp;</text>
+              </title>
+              <font>
+                <family>sans-serif</family>
+              </font>
+              <autosize>false</autosize>
+              <width>700</width>
+              <height>849</height>
+              <showlegend>true</showlegend>
+              <hovermode>closest</hovermode>
+              <xaxis>
+                <range>-468.07767600011374</range>
+                <range>395.44165974915848</range>
+                <autorange>false</autorange>
+                <title>
+                  <text>Cities</text>
+                </title>
+                <type>category</type>
+                <tickfont>
+                  <size>12</size>
+                </tickfont>
+                <nticks>0</nticks>
+              </xaxis>
+              <yaxis>
+                <range>-41360272.113092773</range>
+                <range>64128891.944627516</range>
+                <autorange>false</autorange>
+                <title>
+                  <text>&lt;br&gt;</text>
+                </title>
+                <type>linear</type>
+              </yaxis>
+              <margin>
+                <pad>0</pad>
+                <t>100</t>
+                <b>80</b>
+                <l>80</l>
+                <r>80</r>
+              </margin>
+              <annotations json:Array="true" xmlns:json="http://james.newtonking.com/projects/json">
+                <text>This is the new store</text>
+                <font>
+                  <size>12</size>
+                </font>
+                <textangle>0</textangle>
+                <arrowwidth>2</arrowwidth>
+              </annotations>
+            </Layout>
+          </ChartingFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="ComposerInteractiveCharting" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="246" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_8512_89d542c2db05409781d54fb4593e5bed_\Engine_8512_26990829b38f4da596d00beb7de88a81~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.JoinMultiple.JoinMultiple">
+        <Position x="342" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <JoinByRecPos value="True" />
+          <OutputJoinOnly value="False" />
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Input_#3_Chart" selected="True" rename="Input_#3_Chart" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoinMultiple" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="918" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_8512_89d542c2db05409781d54fb4593e5bed_\Engine_8512_7ceacca8a3854b658abcaeeb07e05742~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerLayout.PortfolioComposerLayout">
+        <Position x="534" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupingMode>PerRecord</GroupingMode>
+          <PreserveSourceFields value="False" />
+          <Orientation>V</Orientation>
+          <Separator>Continuous</Separator>
+          <Width>100%</Width>
+          <Height />
+          <BorderStyle Enabled="false" Color="#000000" Width="2" />
+          <SeparatorStyle Enabled="false" Color="#000000" Width="1" />
+          <Padding>0</Padding>
+          <LayoutFields orderChanged="False">
+            <Field name="Table" selected="True" Alignment="Center" />
+            <Field name="Chart" selected="True" Alignment="Center" />
+            <Field name="Text" selected="True" Alignment="Center" />
+          </LayoutFields>
+          <MergeIntoTable value="False" />
+          <SectionNameForGroup />
+          <SectionNameForAllRecords />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Vertical Layout
+Each Individual Record</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerLayoutPlugin" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerLayout.PortfolioComposerLayout">
+        <Position x="630" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupingMode>PerRecord</GroupingMode>
+          <PreserveSourceFields value="False" />
+          <Orientation>V</Orientation>
+          <Separator>Continuous</Separator>
+          <Width>100%</Width>
+          <Height />
+          <BorderStyle Enabled="false" Color="#000000" Width="2" />
+          <SeparatorStyle Enabled="false" Color="#000000" Width="1" />
+          <Padding>0</Padding>
+          <LayoutFields orderChanged="False">
+            <Field name="Input_#3_Chart" selected="True" Alignment="Center" />
+            <Field name="Layout" selected="True" Alignment="Center" />
+          </LayoutFields>
+          <MergeIntoTable value="False" />
+          <SectionNameForGroup />
+          <SectionNameForAllRecords />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Vertical Layout
+Each Individual Record</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerLayoutPlugin" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="ReportHeader">
+        <Position x="726" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="HeaderText">Weekly Sales Report</Value>
+          <Value name="OutputFormat">day, dd Month, yyyy</Value>
+          <Value name="Language">English</Value>
+          <Value name="IncludeDate">True</Value>
+          <Value name="ImageFile">
+          </Value>
+          <Value name="OwnLogo">false</Value>
+          <Value name="IncludeImage">True</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="ReportHeader\Supporting_Macros\RHEngine.yxmc" EngineDll="Macro" EngineDllEntryPoint="ReportHeader\Supporting_Macros\RHEngine.yxmc" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings>
+        <Position x="822" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="CopyrightText"><![CDATA[© by Shourya Jain [2025] ]]></Value>
+          <Value name="InfoText">Company Name</Value>
+          <Value name="PageNumbers">True</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="FooterMacro.yxmc" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerRender.PortfolioComposerRender">
+        <Position x="918" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFileType />
+          <OutputFile>C:\Users\ADMIN\OneDrive\Desktop\Study Material\Alteryx\Salesreport.pdf</OutputFile>
+          <BatchMode value="False" />
+          <DataField>Layout</DataField>
+          <Separator>Continuous</Separator>
+          <EmbedDependencies value="False" />
+          <ShowHeader value="True" />
+          <HeaderField>Header</HeaderField>
+          <ShowFooter value="True" />
+          <PdfCefOutput value="True" />
+          <FooterField>Footer</FooterField>
+          <OnFirstPage value="True" />
+          <HeaderFooterEdge Distance="0" />
+          <PortraitMode value="True" />
+          <PaperType Width="595" Height="841" Left="36" Right="36" Top="36" Bottom="36" />
+          <DefaultStyles>
+            <Style Name="TextStyle" FontName="Arial" FontSize="14" Justify="Left" ForeColor="#000000" Locale="1033" />
+          </DefaultStyles>
+          <PNGResolution>1</PNGResolution>
+          <PNGLargerAction>squeeze</PNGLargerAction>
+          <PNGLargerThanPageChoice>warning</PNGLargerThanPageChoice>
+          <PNGTransparentBG value="False" />
+          <PNGBackColor value="#ffffff" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerRenderPlugin" />
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerText.PortfolioComposerText">
+        <Position x="438" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Images />
+          <Output>Text</Output>
+          <HeaderMode value="False" />
+          <RawMode value="False" />
+          <ValidatePCXML value="True" />
+          <Message />
+          <RichTextMode value="True" />
+          <RichTextString><![CDATA[{\rtf1\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil\fcharset0 Arial;}}
+\viewkind4\uc1\pard\fs24 Report Created on: [DateTimeNow:A] <hr/> \par
+}
+]]></RichTextString>
+          <Styles>
+            <Style Name="TextStyle" />
+          </Styles>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Report Created on: [DateTimeNo...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerTextPlugin" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="DateTimeNow">
+        <Position x="450" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Language">English</Value>
+          <Value name="OutputFormat">HH:mm:ss</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="DateTimeNow\Supporting_Macros\DTNEngine.yxmc" EngineDll="Macro" EngineDllEntryPoint="DateTimeNow\Supporting_Macros\DTNEngine.yxmc" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="VisualLayout">
+        <Position x="330" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <LayoutFields>
+            <Document>
+              <TempFileType>pdf</TempFileType>
+              <PortraitMode value="true" />
+              <RenderType>PDF</RenderType>
+              <PaperType width="794.8288500000001" height="1122.5115" top="48" right="48" bottom="48" left="48">
+                <PageType>A4 (210mm x 297mm)</PageType>
+                <MarginType>0.5in</MarginType>
+              </PaperType>
+            </Document>
+            <Layout>
+              <Node key="1" orientation="vertical" repeatDirection="vertical" fusedChildren="false">
+                <Node key="2" orientation="horizontal" repeatDirection="vertical" isFused="false" connectionName="#1" fieldName="Table" source="Report:Table:Basic:" top="0" left="0" isLocked="false" height="200" width="664" subWidthCount="1" subWidth0="664" />
+                <Node key="3" orientation="horizontal" repeatDirection="vertical" isFused="false" connectionName="#2" fieldName="Chart" source="Report:Chart:" top="0" left="0" isLocked="false" height="200" width="699" subWidthCount="1" subWidth0="699" />
+                <Node key="4" orientation="horizontal" repeatDirection="vertical" isFused="false" connectionName="#3" fieldName="Chart" source="Report:Chart:" top="0" left="0" isLocked="false" height="200" width="699" subWidthCount="1" subWidth0="699" />
+              </Node>
+            </Layout>
+            <TempFiles>{"#1":"C:\\Users\\ADMIN\\AppData\\Local\\Temp\\Alteryx\\Engine_8512_89d542c2db05409781d54fb4593e5bed_\\Engine_10456_99a20ef4ee3e470a821a2d71b321d714_.yxdb","#2":"C:\\Users\\ADMIN\\AppData\\Local\\Temp\\Alteryx\\Engine_8512_89d542c2db05409781d54fb4593e5bed_\\Engine_10456_7c2f13bed5f84c9db0e77867e8da1235_.yxdb","#3":"C:\\Users\\ADMIN\\AppData\\Local\\Temp\\Alteryx\\Engine_8512_89d542c2db05409781d54fb4593e5bed_\\Engine_10456_36cfab6af46f45778a993bc0d1490040_.yxdb"}</TempFiles>
+            <OriginalSnippets>{}</OriginalSnippets>
+            <OriginalThumbnails>{}</OriginalThumbnails>
+            <AllowResizing>true</AllowResizing>
+            <CanJoin>false</CanJoin>
+            <VisFolderPath>C:\Users\ADMIN\AppData\Local\Temp\Alteryx_7548_3f1fa63c-56fe-4cfe-8377-105a213dddd7_</VisFolderPath>
+            <NumDeletions>0</NumDeletions>
+            <NumTinaToggleUses>0</NumTinaToggleUses>
+            <NumSnippetMoves>0</NumSnippetMoves>
+            <NumSnippetRearrangements>0</NumSnippetRearrangements>
+            <NumIncomingConnections>3</NumIncomingConnections>
+          </LayoutFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="ComposerVisualLayout" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="462" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ADMIN\AppData\Local\Temp\Alteryx\Engine_8512_89d542c2db05409781d54fb4593e5bed_\Engine_8512_c66d54840780406fb2d090193018e668~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerRender.PortfolioComposerRender">
+        <Position x="414" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFileType>pdf</TempFileType>
+          <BatchMode value="False" />
+          <DataField>Layout</DataField>
+          <Separator>Continuous</Separator>
+          <EmbedDependencies value="False" />
+          <ShowHeader value="False" />
+          <ShowFooter value="False" />
+          <PdfCefOutput value="True" />
+          <PortraitMode value="True" />
+          <PaperType Width="595" Height="841" Left="36" Right="36" Top="36" Bottom="36" />
+          <DefaultStyles>
+            <Style Name="TextStyle" FontName="Arial" FontSize="14" Justify="Left" ForeColor="#000000" Locale="1033" />
+          </DefaultStyles>
+          <PNGResolution>1</PNGResolution>
+          <PNGLargerAction>squeeze</PNGLargerAction>
+          <PNGLargerThanPageChoice>warning</PNGLargerThanPageChoice>
+          <PNGTransparentBG value="False" />
+          <PNGBackColor value="#ffffff" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerRenderPlugin" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="18" Connection="DTN" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="14" Connection="Report Layout" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output13" />
+      <Destination ToolID="15" Connection="Report Layout" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>practice8</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="29fd951e-398b-4e85-8bbd-90ba850db971" />
+      <Telemetry>
+        <PreviousWorkflowId value="22c4941d-06c7-43b2-9f6d-322b877c337d" />
+        <OriginWorkflowId value="22c4941d-06c7-43b2-9f6d-322b877c337d" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
